@@ -47,7 +47,6 @@ export function Header({
     : 'Parent Login'
 
   const isProgramRoute =
-    currentRoute === '/pre-school' ||
     currentRoute === '/before-after-school' ||
     currentRoute === '/summer-camp'
 
@@ -114,16 +113,6 @@ export function Header({
                       <span className="h-2.5 w-2.5 rounded-full bg-[#3355D6]" />
                       <span className="font-heading text-sm font-bold text-[#101B42]">
                         {t.nav.afterschool}
-                      </span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => go('/pre-school')}
-                      className="flex w-full items-center gap-2.5 rounded-xl px-3.5 py-2.5 text-left transition-colors duration-150 hover:bg-[#FFF5BF]"
-                    >
-                      <span className="h-2.5 w-2.5 rounded-full bg-[#FFD026]" />
-                      <span className="font-heading text-sm font-bold text-[#101B42]">
-                        {t.nav.preschool}
                       </span>
                     </button>
                     <button
@@ -204,13 +193,6 @@ export function Header({
               className="font-heading rounded-2xl px-4 py-3 text-left text-base font-bold text-[#101B42] hover:bg-[#E4ECFF]"
             >
               {t.nav.afterschool}
-            </button>
-            <button
-              type="button"
-              onClick={() => go('/pre-school')}
-              className="font-heading rounded-2xl px-4 py-3 text-left text-base font-bold text-[#101B42] hover:bg-[#FFF5BF]"
-            >
-              {t.nav.preschool}
             </button>
             <button
               type="button"

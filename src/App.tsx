@@ -9,7 +9,6 @@ import { ParentPortal } from './components/ParentPortal'
 import {
   BeforeAfterSchoolPage,
   OurCommitmentPage,
-  PreSchoolPage,
   SummerCampPage,
 } from './components/ProgramDetailPages'
 import { ProgramSections } from './components/ProgramSections'
@@ -18,7 +17,6 @@ import { type AppRoute, type Lang, type ProgramKey } from './data/content'
 
 const VALID_ROUTES: AppRoute[] = [
   '/',
-  '/pre-school',
   '/before-after-school',
   '/summer-camp',
   '/our-commitment',
@@ -111,14 +109,6 @@ export function App() {
 
         {currentRoute === '/summer-camp' && (
           <SummerCampPage
-            lang={lang}
-            onNavigate={navigate}
-            onOpenTour={handleOpenTour}
-          />
-        )}
-
-        {currentRoute === '/pre-school' && (
-          <PreSchoolPage
             lang={lang}
             onNavigate={navigate}
             onOpenTour={handleOpenTour}

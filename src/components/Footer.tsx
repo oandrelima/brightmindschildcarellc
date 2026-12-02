@@ -73,15 +73,6 @@ export function Footer({ lang, onNavigate }: FooterProps) {
               <li>
                 <button
                   type="button"
-                  onClick={() => onNavigate('/pre-school')}
-                  className="transition-colors duration-150 hover:text-white"
-                >
-                  {t.nav.preschool}
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
                   onClick={() => onNavigate('/summer-camp')}
                   className="transition-colors duration-150 hover:text-white"
                 >

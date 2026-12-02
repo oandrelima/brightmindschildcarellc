@@ -263,22 +263,15 @@ export function HeroAndFinder({ lang, onOpenTour, onNavigate }: HeroAndFinderPro
             </button>
             <button
               type="button"
-              onClick={() => onNavigate('/pre-school')}
-              className="btn-tactile font-heading rounded-full bg-[#A6C0FF] px-6 py-3 text-xs font-extrabold uppercase tracking-wider text-[#101B42] shadow-xs hover:bg-[#101B42] hover:text-white"
-            >
-              {t.nav.preschool}
-            </button>
-            <button
-              type="button"
               onClick={() => onNavigate('/summer-camp')}
-              className="btn-tactile font-heading rounded-full bg-white px-6 py-3 text-xs font-extrabold uppercase tracking-wider text-[#101B42] shadow-xs hover:bg-[#101B42] hover:text-white"
+              className="btn-tactile font-heading rounded-full bg-[#A6C0FF] px-6 py-3 text-xs font-extrabold uppercase tracking-wider text-[#101B42] shadow-xs hover:bg-[#101B42] hover:text-white"
             >
               {t.nav.summer}
             </button>
             <button
               type="button"
               onClick={() => onNavigate('/our-commitment')}
-              className="btn-tactile font-heading rounded-full bg-[#A6C0FF] px-6 py-3 text-xs font-extrabold uppercase tracking-wider text-[#101B42] shadow-xs hover:bg-[#101B42] hover:text-white"
+              className="btn-tactile font-heading rounded-full bg-white px-6 py-3 text-xs font-extrabold uppercase tracking-wider text-[#101B42] shadow-xs hover:bg-[#101B42] hover:text-white"
             >
               {t.nav.commitment}
             </button>

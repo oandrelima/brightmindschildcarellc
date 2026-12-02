@@ -1,10 +1,9 @@
 export type Lang = 'en' | 'pt'
 
-export type ProgramKey = 'preschool' | 'afterschool' | 'summer'
+export type ProgramKey = 'afterschool' | 'summer'
 
 export type AppRoute =
   | '/'
-  | '/pre-school'
   | '/before-after-school'
   | '/summer-camp'
   | '/our-commitment'
@@ -43,16 +42,10 @@ export const SITE_CONTENT = {
       scheduleLabel: 'Schedule',
       checkBtn: 'View Details',
       programs: [
-        { value: 'preschool', label: 'Pre-School Care (Ages 2.5 – 5)' },
         { value: 'afterschool', label: 'Before & After School Care (Grades K – 5)' },
         { value: 'summer', label: 'Summer Camps (Ages 4 – 12)' },
       ],
       schedules: {
-        preschool: [
-          { value: 'full', label: 'Full Day (7:30 AM – 5:30 PM)' },
-          { value: 'morning', label: 'Morning (8:00 AM – 1:00 PM)' },
-          { value: 'part', label: '3 Days / Week' },
-        ],
         afterschool: [
           { value: 'before_after', label: 'Before & After School Care' },
           { value: 'five', label: 'After School Only — 5 Days / Week' },
@@ -65,41 +58,6 @@ export const SITE_CONTENT = {
         ],
       },
       results: {
-        preschool: {
-          full: {
-            programKey: 'preschool',
-            title: 'Little Sparks Pre-School — Full Day',
-            ages: 'Ages 2.5 – 5',
-            hours: 'Mon–Fri • 7:30 AM – 5:30 PM',
-            tuition: 'From $285 / week',
-            included: [
-              'Safe, structured early learning & play stations',
-              'Morning & afternoon snacks included',
-            ],
-          },
-          morning: {
-            programKey: 'preschool',
-            title: 'Little Sparks Pre-School — Morning',
-            ages: 'Ages 2.5 – 5',
-            hours: 'Mon–Fri • 8:00 AM – 1:00 PM',
-            tuition: 'From $195 / week',
-            included: [
-              'Circle time, phonics, sensory art & outdoor play',
-              'Attentive small-group supervision',
-            ],
-          },
-          part: {
-            programKey: 'preschool',
-            title: 'Little Sparks Pre-School — 3 Days / Week',
-            ages: 'Ages 2.5 – 5',
-            hours: 'Mon / Wed / Fri • 7:30 AM – 5:30 PM',
-            tuition: 'From $210 / week',
-            included: [
-              'Consistent routines & positive peer relationships',
-              '10% sibling discount available',
-            ],
-          },
-        },
         afterschool: {
           before_after: {
             programKey: 'afterschool',
@@ -351,17 +309,10 @@ export const SITE_CONTENT = {
       headlineMark: 'Bright Minds',
       subtitle: 'Simple, organized daily routines that give children familiarity and stability.',
       tabs: [
-        { key: 'preschool' as ProgramKey, label: 'Pre-School' },
-        { key: 'afterschool' as ProgramKey, label: 'Before & After' },
+        { key: 'afterschool' as ProgramKey, label: 'Before & After School' },
         { key: 'summer' as ProgramKey, label: 'Summer Camp' },
       ],
       schedules: {
-        preschool: [
-          { time: '7:30 – 9:00 AM', title: 'Warm Welcome & Stations', desc: 'Gentle arrival with blocks and cozy books.' },
-          { time: '9:00 – 11:30 AM', title: 'Circle Time, Discovery & Outdoor Play', desc: 'Songs, early literacy, snack, and sunny playground time.' },
-          { time: '12:00 – 2:30 PM', title: 'Lunch & Cozy Rest', desc: 'Shared lunch followed by quiet rest.' },
-          { time: '2:30 – 5:30 PM', title: 'Creative Play & Pickup', desc: 'Afternoon snack, art activities, and family communication.' },
-        ],
         afterschool: [
           { time: 'Morning Bell', title: 'Before-School Care', desc: 'Calm, supervised on-campus arrival and morning activities before class.' },
           { time: 'Dismissal – 3:30 PM', title: 'Safe Check-In & Snack', desc: 'Organized attendance directly on campus, snack, and group check-in.' },
@@ -514,16 +465,10 @@ export const SITE_CONTENT = {
       scheduleLabel: 'Horário',
       checkBtn: 'Ver Detalhes',
       programs: [
-        { value: 'preschool', label: 'Pre-School Care (2,5 a 5 anos)' },
         { value: 'afterschool', label: 'Before & After School (Grades K – 5)' },
         { value: 'summer', label: 'Summer Camps (4 a 12 anos)' },
       ],
       schedules: {
-        preschool: [
-          { value: 'full', label: 'Integral (7:30 AM – 5:30 PM)' },
-          { value: 'morning', label: 'Manhã (8:00 AM – 1:00 PM)' },
-          { value: 'part', label: '3 Dias / Semana' },
-        ],
         afterschool: [
           { value: 'before_after', label: 'Before & After School Completo' },
           { value: 'five', label: 'After School — 5 Dias / Semana' },
@@ -536,41 +481,6 @@ export const SITE_CONTENT = {
         ],
       },
       results: {
-        preschool: {
-          full: {
-            programKey: 'preschool',
-            title: 'Little Sparks Pre-School — Integral',
-            ages: '2,5 a 5 anos',
-            hours: 'Seg–Sex • 7:30 AM – 5:30 PM',
-            tuition: 'A partir de $285 / semana',
-            included: [
-              'Ambiente seguro, estruturado e acolhedor',
-              'Lanches da manhã e tarde inclusos',
-            ],
-          },
-          morning: {
-            programKey: 'preschool',
-            title: 'Little Sparks Pre-School — Manhã',
-            ages: '2,5 a 5 anos',
-            hours: 'Seg–Sex • 8:00 AM – 1:00 PM',
-            tuition: 'A partir de $195 / semana',
-            included: [
-              'Rodinha, fonética, arte sensorial e parquinho',
-              'Supervisão atenta em turmas reduzidas',
-            ],
-          },
-          part: {
-            programKey: 'preschool',
-            title: 'Little Sparks Pre-School — 3 Dias',
-            ages: '2,5 a 5 anos',
-            hours: 'Seg / Qua / Sex • 7:30 AM – 5:30 PM',
-            tuition: 'A partir de $210 / semana',
-            included: [
-              'Rotinas consistentes e socialização positiva',
-              '10% de desconto para irmãos',
-            ],
-          },
-        },
         afterschool: {
           before_after: {
             programKey: 'afterschool',
@@ -822,17 +732,10 @@ export const SITE_CONTENT = {
       headlineMark: 'Bright Minds',
       subtitle: 'Rotinas simples e organizadas que trazem familiaridade e estabilidade.',
       tabs: [
-        { key: 'preschool' as ProgramKey, label: 'Pre-School' },
-        { key: 'afterschool' as ProgramKey, label: 'Before & After' },
+        { key: 'afterschool' as ProgramKey, label: 'Before & After School' },
         { key: 'summer' as ProgramKey, label: 'Summer Camp' },
       ],
       schedules: {
-        preschool: [
-          { time: '7:30 – 9:00 AM', title: 'Boas-Vindas & Estações', desc: 'Chegada acolhedora com blocos e leitura.' },
-          { time: '9:00 – 11:30 AM', title: 'Rodinha, Descoberta & Parquinho', desc: 'Música, linguagem, lanche e sol ao ar livre.' },
-          { time: '12:00 – 2:30 PM', title: 'Almoço & Descanso', desc: 'Refeição em grupo seguida de repouso tranquilo.' },
-          { time: '2:30 – 5:30 PM', title: 'Ateliê & Saída Segura', desc: 'Lanche da tarde, artes e diálogo com os pais.' },
-        ],
         afterschool: [
           { time: 'Antes da Aula', title: 'Before-School no Campus', desc: 'Recepção supervisionada e manhã tranquila na própria escola.' },
           { time: 'Saída – 3:30 PM', title: 'Check-In Seguro & Lanche', desc: 'Chamada organizada no campus, lanche e acolhimento.' },
