@@ -1,0 +1,414 @@
+@import "tailwindcss";
+
+@theme {
+  /* Heavy geometric Black typography inspired by Muller Ultra Black */
+  --font-hero: "League Spartan", "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-display: "League Spartan", "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-heading: "Montserrat", "Jost", system-ui, -apple-system, sans-serif;
+  --font-sans: "Jost", system-ui, -apple-system, sans-serif;
+
+  /* Vibrant Sunshine Yellow + Saturated Pastel Periwinkle + Crisp White + Deep Royal Ink */
+  --color-sun-200: #FFE047;
+  --color-sun-400: #FFD026;
+  --color-sun-500: #F0B400;
+
+  --color-pastel-100: #E4ECFF;
+  --color-pastel-200: #C2D4FF;
+  --color-pastel-300: #A6C0FF;
+  --color-pastel-600: #3355D6;
+
+  --color-ink-950: #0B1336;
+  --color-ink-900: #101B42;
+  --color-ink-700: #253461;
+}
+
+:root {
+  --duration-fast: 150ms;
+  --duration-default: 260ms;
+  --duration-slow: 560ms;
+  --ease-out: cubic-bezier(0.0, 0.0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0.0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink-900);
+    background-color: #ffffff;
+    font-weight: 500;
+  }
+
+  h1, h2 {
+    font-family: var(--font-display);
+    letter-spacing: -0.035em;
+    font-weight: 900;
+    text-wrap: balance;
+  }
+
+  h3, h4, .font-heading {
+    font-family: var(--font-heading);
+    letter-spacing: -0.015em;
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 900;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  .font-hero-ultra {
+    font-family: var(--font-hero);
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    -webkit-text-stroke: 0.014em currentColor;
+    text-wrap: balance;
+  }
+}
+
+/*
+ * Tactile Surface Textures + Soft Centered Ambient Glow
+ * Glows are vertically centered (50%) with a 42% vertical radius so they fade to
+ * 100% transparent well before the top/bottom section seams — zero sharp cutoffs!
+ */
+.bg-sun-texture {
+  background-color: #FFD026;
+  background-image:
+    radial-gradient(rgba(16, 27, 66, 0.075) 1.4px, transparent 1.4px),
+    radial-gradient(ellipse 62% 42% at 24% 52%, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.14) 55%, transparent 100%),
+    radial-gradient(ellipse 52% 38% at 80% 56%, rgba(255, 246, 179, 0.45) 0%, transparent 100%);
+  background-size: 26px 26px, 100% 100%, 100% 100%;
+}
+
+.bg-pastel-texture {
+  background-color: #A6C0FF;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.34) 1.5px, transparent 1.5px),
+    radial-gradient(ellipse 60% 42% at 76% 52%, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.12) 55%, transparent 100%),
+    radial-gradient(ellipse 50% 36% at 22% 54%, rgba(228, 236, 255, 0.4) 0%, transparent 100%);
+  background-size: 28px 28px, 100% 100%, 100% 100%;
+}
+
+.bg-pastel-soft-texture {
+  background-color: #C2D4FF;
+  background-image:
+    linear-gradient(to right, rgba(16, 27, 66, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 27, 66, 0.04) 1px, transparent 1px),
+    radial-gradient(ellipse 64% 40% at 50% 52%, rgba(255, 255, 255, 0.4) 0%, transparent 100%);
+  background-size: 36px 36px, 36px 36px, 100% 100%;
+}
+
+.bg-white-texture {
+  background-color: #FFFFFF;
+  background-image: radial-gradient(rgba(51, 85, 214, 0.065) 1.3px, transparent 1.3px);
+  background-size: 28px 28px;
+}
+
+/* Subtle global SVG paper grain overlay applied cleanly to tactile cards/surfaces */
+.card-grain {
+  position: relative;
+}
+.card-grain::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0.045;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/*
+ * Optical box compensation for League Spartan
+ */
+.hero-highlight-box {
+  display: inline-block;
+  background-color: #FFFFFF;
+  color: #101B42;
+  padding: 0.22em 0.34em 0.01em 0.34em;
+  border-radius: 0.22em;
+  line-height: 0.88;
+  vertical-align: baseline;
+}
+
+.marker-yellow,
+.marker-pastel,
+.marker-white {
+  display: inline-block;
+  padding: 0.2em 0.3em 0.04em 0.3em;
+  border-radius: 0.22em;
+  line-height: 0.94;
+  vertical-align: baseline;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.marker-yellow {
+  background-color: #FFD026;
+  color: #101B42;
+}
+
+.marker-pastel {
+  background-color: #C2D4FF;
+  color: #101B42;
+}
+
+.marker-white {
+  background-color: #FFFFFF;
+  color: #101B42;
+}
+
+/* Tactile button & card micro-interactions */
+.btn-tactile {
+  transition:
+    transform var(--duration-fast) var(--ease-spring),
+    background-color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out),
+    box-shadow var(--duration-default) var(--ease-out);
+}
+.btn-tactile:hover {
+  transform: translateY(-2.5px);
+}
+.btn-tactile:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.card-interactive {
+  transition:
+    transform 280ms var(--ease-spring),
+    box-shadow 280ms var(--ease-out),
+    background-color 200ms var(--ease-out);
+}
+.card-interactive:hover {
+  transform: translateY(-5px);
+}
+
+/* Visibly Animated Drifting & Bobbing Clouds + Scenery */
+@keyframes cloud-drift-left-right {
+  0% {
+    transform: translate3d(-36px, 0px, 0);
+  }
+  50% {
+    transform: translate3d(28px, -14px, 0);
+  }
+  100% {
+    transform: translate3d(72px, 4px, 0);
+  }
+}
+
+@keyframes cloud-drift-right-left {
+  0% {
+    transform: translate3d(38px, 0px, 0);
+  }
+  50% {
+    transform: translate3d(-30px, 14px, 0);
+  }
+  100% {
+    transform: translate3d(-76px, -6px, 0);
+  }
+}
+
+@keyframes cloud-traverse-across {
+  0% {
+    transform: translate3d(-18vw, 0px, 0);
+  }
+  50% {
+    transform: translate3d(50vw, -12px, 0);
+  }
+  100% {
+    transform: translate3d(115vw, 4px, 0);
+  }
+}
+
+@keyframes sun-spin-slow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.06);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+@keyframes wave-slide-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes wave-slide-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes tab-panel-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes page-view-enter {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes page-content-rise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes modal-enter {
+  0% {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-cloud-left {
+  animation: cloud-drift-left-right 7.5s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.animate-cloud-right {
+  animation: cloud-drift-right-left 8.5s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.animate-cloud-pass {
+  animation: cloud-traverse-across 28s linear infinite;
+  will-change: transform;
+}
+
+.animate-cloud-pass-delayed {
+  animation: cloud-traverse-across 34s linear -15s infinite;
+  will-change: transform;
+}
+
+.animate-sun-slow {
+  animation: sun-spin-slow 28s linear infinite;
+  will-change: transform;
+}
+
+.animate-wave-front {
+  animation: wave-slide-left 14s linear infinite;
+  will-change: transform;
+}
+
+.animate-wave-back {
+  animation: wave-slide-right 20s linear infinite;
+  will-change: transform;
+}
+
+.animate-tab-enter {
+  animation: tab-panel-enter 280ms var(--ease-spring) both;
+}
+
+.animate-page-enter {
+  animation: page-view-enter 220ms var(--ease-out) both;
+}
+
+.animate-page-content {
+  animation: page-content-rise 420ms var(--ease-spring) both;
+}
+
+.animate-modal-enter {
+  animation: modal-enter 240ms var(--ease-spring) both;
+}
+
+/* Lively Spring Scroll-Triggered Reveal */
+.reveal-item {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0) scale(0.985);
+  transition:
+    opacity var(--duration-slow) var(--ease-spring),
+    transform var(--duration-slow) var(--ease-spring);
+  will-change: opacity, transform;
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Smooth CSS Grid Accordion Disclosure */
+.accordion-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--duration-default) var(--ease-spring),
+    opacity var(--duration-default) var(--ease-out);
+}
+
+.accordion-content.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.accordion-inner {
+  overflow: hidden;
+}
+
+/* Mandatory Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-cloud-left,
+  .animate-cloud-right,
+  .animate-cloud-pass,
+  .animate-cloud-pass-delayed,
+  .animate-sun-slow,
+  .animate-wave-front,
+  .animate-wave-back,
+  .animate-tab-enter,
+  .animate-page-enter,
+  .animate-page-content,
+  .animate-modal-enter {
+    animation: none !important;
+  }
+
+  .reveal-item {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .btn-tactile,
+  .card-interactive,
+  .accordion-content {
+    transition-duration: 0.01ms !important;
+  }
+}
