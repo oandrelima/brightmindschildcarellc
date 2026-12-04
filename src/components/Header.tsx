@@ -56,19 +56,19 @@ export function Header({
       className="fixed inset-x-0 top-0 z-50 px-4 pt-3.5 sm:px-8 sm:pt-5"
     >
       <nav className="mx-auto flex max-w-[1360px] items-center justify-between gap-3">
-        {/* Left Floating Brand Pill */}
+        {/* Left Floating Brand Badge */}
         <div
           onClick={(e) => {
             e.preventDefault()
             go('/')
           }}
-          className={`flex h-14 cursor-pointer items-center rounded-full bg-white/95 pl-2 pr-5 backdrop-blur-md transition-shadow duration-200 ${
+          className={`flex cursor-pointer items-center rounded-[1.5rem] bg-white/95 px-3.5 py-2 backdrop-blur-md transition-all duration-300 sm:px-4 ${
             scrolled
-              ? 'shadow-lg shadow-[#101B42]/10 ring-1 ring-[#101B42]/8'
-              : 'shadow-sm shadow-[#101B42]/6'
+              ? 'shadow-lg shadow-[#101B42]/12 ring-1 ring-[#101B42]/8'
+              : 'shadow-md shadow-[#101B42]/10 ring-1 ring-[#101B42]/6'
           }`}
         >
-          <Logo />
+          <Logo compact={scrolled} />
         </div>
 
         {/* Right Minimalist Floating Capsule (No EN/PT button) + Tour Pill */}

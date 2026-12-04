@@ -29,7 +29,7 @@ export function HeroAndFinder({ lang, onOpenTour, onNavigate }: HeroAndFinderPro
   const currentResult = t.finder.results[selectedProgram][activeSchedule]
 
   return (
-    <section className="bg-sun-texture relative overflow-x-clip pt-28 sm:pt-34">
+    <section className="bg-sun-texture relative overflow-x-clip pt-34 sm:pt-40">
       {/* Continuous Traversing Sky Clouds (Background Layer) */}
       <svg
         viewBox="0 0 220 96"

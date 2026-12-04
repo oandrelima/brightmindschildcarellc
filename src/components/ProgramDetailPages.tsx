@@ -60,7 +60,7 @@ export function BeforeAfterSchoolPage({ lang, onNavigate, onOpenTour }: DetailPa
   return (
     <div className="animate-page-enter">
       {/* Page Hero — Pastel Periwinkle */}
-      <section className="bg-pastel-texture relative overflow-hidden pt-28 sm:pt-34">
+      <section className="bg-pastel-texture relative overflow-hidden pt-34 sm:pt-40">
         <svg
           viewBox="0 0 260 120"
           className="animate-cloud-right pointer-events-none absolute -right-10 top-24 hidden w-64 text-white/75 md:block"
@@ -263,7 +263,7 @@ export function SummerCampPage({ lang, onNavigate, onOpenTour }: DetailPageProps
 
   return (
     <div className="animate-page-enter">
-      <section className="bg-sun-texture relative overflow-hidden pt-28 sm:pt-34">
+      <section className="bg-sun-texture relative overflow-hidden pt-34 sm:pt-40">
         <svg
           viewBox="0 0 260 120"
           className="animate-cloud-right pointer-events-none absolute -right-10 top-24 hidden w-64 text-white/80 md:block"
@@ -426,7 +426,7 @@ export function OurCommitmentPage({ lang, onNavigate, onOpenTour }: DetailPagePr
 
   return (
     <div className="animate-page-enter">
-      <section className="bg-pastel-soft-texture relative overflow-hidden pt-28 sm:pt-34">
+      <section className="bg-pastel-soft-texture relative overflow-hidden pt-34 sm:pt-40">
         <svg
           viewBox="0 0 260 120"
           className="animate-cloud-right pointer-events-none absolute -right-10 top-24 hidden w-64 text-white/80 md:block"

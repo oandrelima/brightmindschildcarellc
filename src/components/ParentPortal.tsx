@@ -10,7 +10,7 @@ interface ParentPortalProps {
 
 export function ParentPortal({ onBackHome, onOpenTour }: ParentPortalProps) {
   return (
-    <section className="bg-sun-texture relative flex min-h-[84vh] items-center justify-center overflow-hidden px-4 pb-20 pt-28 sm:pt-34">
+    <section className="bg-sun-texture relative flex min-h-[84vh] items-center justify-center overflow-hidden px-4 pb-20 pt-36 sm:pt-44">
       <svg
         viewBox="0 0 260 120"
         className="animate-cloud-left pointer-events-none absolute -left-12 top-28 hidden w-60 text-white/85 md:block"
@@ -33,7 +33,7 @@ export function ParentPortal({ onBackHome, onOpenTour }: ParentPortalProps) {
           <img
             src="/images/bright-minds-logo.png"
             alt="Bright Minds Childcare LLC"
-            className="mx-auto h-28 w-28 rounded-full object-contain drop-shadow-md sm:h-32 sm:w-32"
+            className="mx-auto h-36 w-auto object-contain drop-shadow-sm sm:h-44"
           />
 
           <h1 className="mt-6 font-display text-4xl leading-none text-[#101B42]">
