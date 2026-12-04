@@ -64,7 +64,7 @@ export function Footer({ lang, onNavigate }: FooterProps) {
               <li>
                 <button
                   type="button"
-                  onClick={() => onNavigate('/before-after-school')}
+                  onClick={() => onNavigate('/after-school')}
                   className="transition-colors duration-150 hover:text-white"
                 >
                   {t.nav.afterschool}
@@ -174,7 +174,7 @@ export function Footer({ lang, onNavigate }: FooterProps) {
             </button>
             <button
               type="button"
-              onClick={() => onNavigate('/before-after-school')}
+              onClick={() => onNavigate('/after-school')}
               className="transition-colors duration-150 hover:text-[#FFD026]"
             >
               {t.footer.terms}

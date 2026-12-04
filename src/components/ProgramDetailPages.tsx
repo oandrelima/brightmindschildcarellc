@@ -137,7 +137,7 @@ export function BeforeAfterSchoolPage({ lang, onNavigate, onOpenTour }: DetailPa
               <div className="relative overflow-hidden rounded-[2rem] bg-[#F3F6FF]">
                 <img
                   src="/images/afterschool.jpg"
-                  alt="Children enjoying supervised Before and After School Care"
+                  alt="Children enjoying supervised After-School Care"
                   className="aspect-[4/3] w-full object-cover"
                 />
               </div>
@@ -475,8 +475,10 @@ export function OurCommitmentPage({ lang, onNavigate, onOpenTour }: DetailPagePr
                 </p>
               ))}
 
-              <blockquote className="rounded-3xl bg-[#FFD026] p-7 font-display text-2xl leading-[1.15] text-[#101B42] sm:text-3xl">
-                “{page.highlightQuote}”
+              <blockquote className="rounded-3xl bg-[#FFD026] px-7 py-6 text-center shadow-sm shadow-[#101B42]/6 sm:px-10 sm:py-8">
+                <p className="font-display text-balance text-2xl leading-[1.24] text-[#101B42] sm:text-3xl">
+                  “{page.highlightQuote}”
+                </p>
               </blockquote>
             </Reveal>
 
@@ -535,7 +537,7 @@ export function OurCommitmentPage({ lang, onNavigate, onOpenTour }: DetailPagePr
             </button>
             <button
               type="button"
-              onClick={() => onNavigate('/before-after-school')}
+              onClick={() => onNavigate('/after-school')}
               className="btn-tactile font-heading inline-flex h-14 items-center rounded-full bg-white px-7 text-sm font-extrabold uppercase tracking-wider text-[#101B42]"
             >
               {t.nav.afterschool}

@@ -117,7 +117,7 @@ export function TourModal({
                     onChange={(e) => setProgram(e.target.value as ProgramKey)}
                     className="w-full rounded-xl border-2 border-[#E8EEFF] bg-[#F4F7FF]/40 px-3.5 py-2.5 text-sm font-bold text-[#1E2749] outline-none focus:border-[#8FA8FA] focus:bg-white"
                   >
-                    <option value="afterschool">Before & After School Care (Grades K–5)</option>
+                    <option value="afterschool">After-School Care (Grades K–5)</option>
                     <option value="summer">Summer Camps (Ages 4–12)</option>
                   </select>
                 </div>

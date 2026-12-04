@@ -4,7 +4,7 @@ export type ProgramKey = 'afterschool' | 'summer'
 
 export type AppRoute =
   | '/'
-  | '/before-after-school'
+  | '/after-school'
   | '/summer-camp'
   | '/our-commitment'
   | '/parent-portal'
@@ -25,7 +25,7 @@ export const SITE_CONTENT = {
     nav: {
       programs: 'Programs',
       preschool: 'Pre-School Care',
-      afterschool: 'Before & After School',
+      afterschool: 'After-School Care',
       summer: 'Summer Camps',
       commitment: 'Our Commitment',
       rhythm: 'Daily Rhythm',
@@ -42,13 +42,12 @@ export const SITE_CONTENT = {
       scheduleLabel: 'Schedule',
       checkBtn: 'View Details',
       programs: [
-        { value: 'afterschool', label: 'Before & After School Care (Grades K – 5)' },
+        { value: 'afterschool', label: 'After-School Care (Grades K – 5)' },
         { value: 'summer', label: 'Summer Camps (Ages 4 – 12)' },
       ],
       schedules: {
         afterschool: [
-          { value: 'before_after', label: 'Before & After School Care' },
-          { value: 'five', label: 'After School Only — 5 Days / Week' },
+          { value: 'five', label: 'After-School Care — 5 Days / Week' },
           { value: 'three', label: 'Flexible 3 Days / Week' },
         ],
         summer: [
@@ -59,33 +58,22 @@ export const SITE_CONTENT = {
       },
       results: {
         afterschool: {
-          before_after: {
-            programKey: 'afterschool',
-            title: 'Before & After School Care — On Campus',
-            ages: 'Grades K – 5',
-            hours: 'Morning Bell & Dismissal – 6:00 PM',
-            tuition: 'From $175 / week',
-            included: [
-              'Located directly on participating school campuses',
-              'Caring supervision, structured routines & homework time',
-            ],
-          },
           five: {
             programKey: 'afterschool',
-            title: 'After School Care — 5 Days / Week',
+            title: 'After-School Care — 5 Days / Week',
             ages: 'Grades K – 5',
             hours: 'School Dismissal – 6:00 PM',
             tuition: 'From $135 / week',
             included: [
-              'Safe on-campus transition, snack & organized routines',
-              'Homework support, friendships & active play',
+              'Located directly on participating school campuses',
+              'Safe on-campus transition, snack, homework support & active play',
             ],
           },
           three: {
             programKey: 'afterschool',
-            title: 'Before & After School — 3 Days / Week',
+            title: 'After-School Care — 3 Days / Week',
             ages: 'Grades K – 5',
-            hours: 'Flexible School Days',
+            hours: 'Flexible School Days (Dismissal – 6:00 PM)',
             tuition: 'From $95 / week',
             included: [
               'Dependable schedule tailored to your family',
@@ -145,17 +133,17 @@ export const SITE_CONTENT = {
         cta: 'Explore Pre-School',
       },
       afterschool: {
-        headlinePre: 'Before & ',
-        headlineMark: 'After School',
+        headlinePre: '',
+        headlineMark: 'After-School',
         headlinePost: ' Care',
         description:
-          'Our Before & After School Care Programs provide children with a safe, welcoming, and supervised environment conveniently located directly on participating school campuses.',
+          'Our After-School Care Programs provide children with a safe, welcoming, and supervised environment conveniently located directly on participating school campuses.',
         highlights: [
           'Safe, consistent structure & clear daily expectations',
           'Attentive supervision & positive peer relationships',
           'Open communication that gives parents true peace of mind',
         ],
-        cta: 'Explore Before & After School',
+        cta: 'Explore After-School Care',
       },
       summer: {
         headlinePre: 'Dependable, Engaging ',
@@ -190,12 +178,12 @@ export const SITE_CONTENT = {
     },
     pages: {
       beforeAfter: {
-        titlePre: 'Before & ',
-        titleMark: 'After School',
+        titlePre: '',
+        titleMark: 'After-School',
         titlePost: ' Care',
         subtitle: 'A Safe, Structured, and Supportive Place for Every Child.',
         paragraphs: [
-          'Our Before & After School Care Programs provide children with a safe, welcoming, and supervised environment conveniently located directly on participating school campuses.',
+          'Our After-School Care Programs provide children with a safe, welcoming, and supervised environment conveniently located directly on participating school campuses.',
           'We understand that families need dependable childcare they can trust. Our goal is to provide a consistent, structured environment where children feel comfortable, respected, and supported throughout their time with us.',
           "We believe that quality childcare starts with strong supervision, clear expectations, positive relationships, and a genuine commitment to children's safety and well-being.",
         ],
@@ -295,7 +283,7 @@ export const SITE_CONTENT = {
           },
           {
             title: 'School Campus Partnerships',
-            desc: 'Convenient on-campus Before & After School care working hand-in-hand with local school communities.',
+            desc: 'Convenient on-campus After-School care working hand-in-hand with local school communities.',
           },
           {
             title: 'Open Family Communication',
@@ -309,15 +297,15 @@ export const SITE_CONTENT = {
       headlineMark: 'Bright Minds',
       subtitle: 'Simple, organized daily routines that give children familiarity and stability.',
       tabs: [
-        { key: 'afterschool' as ProgramKey, label: 'Before & After School' },
+        { key: 'afterschool' as ProgramKey, label: 'After-School Care' },
         { key: 'summer' as ProgramKey, label: 'Summer Camp' },
       ],
       schedules: {
         afterschool: [
-          { time: 'Morning Bell', title: 'Before-School Care', desc: 'Calm, supervised on-campus arrival and morning activities before class.' },
-          { time: 'Dismissal – 3:30 PM', title: 'Safe Check-In & Snack', desc: 'Organized attendance directly on campus, snack, and group check-in.' },
-          { time: '3:30 – 4:45 PM', title: 'Homework & Structured Activities', desc: 'Dedicated homework time alongside supervised active play.' },
-          { time: '4:45 – 6:00 PM', title: 'Clubs, Friends & Smooth Pickup', desc: 'Positive peer games, creative stations, and verified parent pickup.' },
+          { time: 'Dismissal – 3:30 PM', title: 'Safe Check-In & Snack', desc: 'Organized attendance directly on campus, snack, and group welcome.' },
+          { time: '3:30 – 4:15 PM', title: 'Homework & Quiet Focus', desc: 'Dedicated, calm homework time with supportive staff guidance.' },
+          { time: '4:15 – 5:15 PM', title: 'Active Play & Creative Stations', desc: 'Structured outdoor games, arts, and age-appropriate activities.' },
+          { time: '5:15 – 6:00 PM', title: 'Friends & Smooth Pickup', desc: 'Relaxed wind-down activities and verified parent pickup.' },
         ],
         summer: [
           { time: '7:30 – 9:00 AM', title: 'Supervised Arrival & Welcome', desc: 'Friendly check-in and calm morning group games.' },
@@ -339,7 +327,7 @@ export const SITE_CONTENT = {
       cards: [
         {
           title: 'On-Campus Care',
-          desc: 'Before & After School care conveniently located at participating schools.',
+          desc: 'After-School care conveniently located at participating schools.',
           action: 'Learn More',
         },
         {
@@ -387,8 +375,8 @@ export const SITE_CONTENT = {
       headline: 'Frequently Asked Questions',
       items: [
         {
-          q: 'Where do Before & After School programs take place?',
-          a: 'Our Before & After School Care Programs are conveniently located directly on participating school campuses, giving children a safe, seamless transition before and after the school day.',
+          q: 'Where do After-School programs take place?',
+          a: 'Our After-School Care Programs are conveniently located directly on participating school campuses, giving children a safe, seamless transition right after the school day.',
         },
         {
           q: 'What can families expect from Bright Minds each day?',
@@ -448,7 +436,7 @@ export const SITE_CONTENT = {
     nav: {
       programs: 'Programas',
       preschool: 'Pre-School Care',
-      afterschool: 'Before & After School',
+      afterschool: 'After-School Care',
       summer: 'Summer Camps',
       commitment: 'Nosso Compromisso',
       rhythm: 'Rotina',
@@ -465,13 +453,12 @@ export const SITE_CONTENT = {
       scheduleLabel: 'Horário',
       checkBtn: 'Ver Detalhes',
       programs: [
-        { value: 'afterschool', label: 'Before & After School (Grades K – 5)' },
+        { value: 'afterschool', label: 'After-School Care (Grades K – 5)' },
         { value: 'summer', label: 'Summer Camps (4 a 12 anos)' },
       ],
       schedules: {
         afterschool: [
-          { value: 'before_after', label: 'Before & After School Completo' },
-          { value: 'five', label: 'After School — 5 Dias / Semana' },
+          { value: 'five', label: 'After-School — 5 Dias / Semana' },
           { value: 'three', label: 'Flexível — 3 Dias / Semana' },
         ],
         summer: [
@@ -482,33 +469,22 @@ export const SITE_CONTENT = {
       },
       results: {
         afterschool: {
-          before_after: {
-            programKey: 'afterschool',
-            title: 'Before & After School — Na Escola',
-            ages: 'Grades K – 5',
-            hours: 'Antes da Aula & Saída – 6:00 PM',
-            tuition: 'A partir de $175 / semana',
-            included: [
-              'Localizado diretamente nas escolas participantes',
-              'Supervisão dedicada, rotina organizada e apoio escolar',
-            ],
-          },
           five: {
             programKey: 'afterschool',
-            title: 'After School Care — 5 Dias / Semana',
+            title: 'After-School Care — 5 Dias / Semana',
             ages: 'Grades K – 5',
             hours: 'Saída Escolar – 6:00 PM',
             tuition: 'A partir de $135 / semana',
             included: [
-              'Transição segura no campus, lanche e rotina clara',
-              'Apoio nas tarefas, amizades e recreação supervisionada',
+              'Localizado diretamente nas escolas participantes',
+              'Transição segura no campus, lanche, apoio nas tarefas e recreação',
             ],
           },
           three: {
             programKey: 'afterschool',
-            title: 'Before & After School — 3 Dias',
+            title: 'After-School Care — 3 Dias / Semana',
             ages: 'Grades K – 5',
-            hours: 'Dias Escolares Flexíveis',
+            hours: 'Dias Escolares Flexíveis (Saída – 6:00 PM)',
             tuition: 'A partir de $95 / semana',
             included: [
               'Cuidado confiável adaptado à rotina da família',
@@ -568,17 +544,17 @@ export const SITE_CONTENT = {
         cta: 'Conhecer o Pre-School',
       },
       afterschool: {
-        headlinePre: 'Before & ',
-        headlineMark: 'After School',
+        headlinePre: '',
+        headlineMark: 'After-School',
         headlinePost: ' Care',
         description:
-          'Nossos programas de Before & After School oferecem às crianças um ambiente seguro, acolhedor e supervisionado, localizado diretamente nos campi das escolas participantes.',
+          'Nossos programas de After-School Care oferecem às crianças um ambiente seguro, acolhedor e supervisionado, localizado diretamente nos campi das escolas participantes.',
         highlights: [
           'Estrutura consistente, segurança e expectativas claras',
           'Supervisão responsável e relações positivas entre colegas',
           'Comunicação aberta que traz tranquilidade real aos pais',
         ],
-        cta: 'Conhecer Before & After School',
+        cta: 'Conhecer o After-School Care',
       },
       summer: {
         headlinePre: 'Férias Seguras no ',
@@ -613,12 +589,12 @@ export const SITE_CONTENT = {
     },
     pages: {
       beforeAfter: {
-        titlePre: 'Before & ',
-        titleMark: 'After School',
+        titlePre: '',
+        titleMark: 'After-School',
         titlePost: ' Care',
         subtitle: 'Um Lugar Seguro, Estruturado e Acolhedor para Cada Criança.',
         paragraphs: [
-          'Nossos programas de Before & After School Care oferecem às crianças um ambiente seguro, acolhedor e supervisionado, convenientemente localizado diretamente nos campi das escolas participantes.',
+          'Nossos programas de After-School Care oferecem às crianças um ambiente seguro, acolhedor e supervisionado, convenientemente localizado diretamente nos campi das escolas participantes.',
           'Entendemos que as famílias precisam de um cuidado infantil confiável. Nosso objetivo é proporcionar um ambiente consistente e estruturado onde as crianças se sintam confortáveis, respeitadas e apoiadas durante todo o tempo conosco.',
           'Acreditamos que um childcare de qualidade começa com supervisão forte, expectativas claras, relacionamentos positivos e um compromisso genuíno com a segurança e o bem-estar infantil.',
         ],
@@ -732,15 +708,15 @@ export const SITE_CONTENT = {
       headlineMark: 'Bright Minds',
       subtitle: 'Rotinas simples e organizadas que trazem familiaridade e estabilidade.',
       tabs: [
-        { key: 'afterschool' as ProgramKey, label: 'Before & After School' },
+        { key: 'afterschool' as ProgramKey, label: 'After-School Care' },
         { key: 'summer' as ProgramKey, label: 'Summer Camp' },
       ],
       schedules: {
         afterschool: [
-          { time: 'Antes da Aula', title: 'Before-School no Campus', desc: 'Recepção supervisionada e manhã tranquila na própria escola.' },
           { time: 'Saída – 3:30 PM', title: 'Check-In Seguro & Lanche', desc: 'Chamada organizada no campus, lanche e acolhimento.' },
-          { time: '3:30 – 4:45 PM', title: 'Tarefas & Rotina Estruturada', desc: 'Apoio nas lições escolares e recreação orientada.' },
-          { time: '4:45 – 6:00 PM', title: 'Convivência & Saída', desc: 'Jogos cooperativos, oficinas e retirada segura pelos pais.' },
+          { time: '3:30 – 4:15 PM', title: 'Tarefas & Foco Tranquilo', desc: 'Momento dedicado às lições escolares com apoio da equipe.' },
+          { time: '4:15 – 5:15 PM', title: 'Recreação & Oficinas', desc: 'Brincadeiras ao ar livre, artes e atividades por idade.' },
+          { time: '5:15 – 6:00 PM', title: 'Convivência & Saída', desc: 'Jogos tranquilos com amigos e retirada segura pelos pais.' },
         ],
         summer: [
           { time: '7:30 – 9:00 AM', title: 'Chegada Supervisionada', desc: 'Recepção acolhedora e jogos matinais de integração.' },
@@ -762,7 +738,7 @@ export const SITE_CONTENT = {
       cards: [
         {
           title: 'Direto na Escola',
-          desc: 'Before & After School realizado nos campi das escolas participantes.',
+          desc: 'After-School Care realizado nos campi das escolas participantes.',
           action: 'Saiba Mais',
         },
         {
@@ -810,8 +786,8 @@ export const SITE_CONTENT = {
       headline: 'Perguntas Frequentes',
       items: [
         {
-          q: 'Onde funcionam os programas de Before & After School?',
-          a: 'Nossos programas de Before & After School funcionam diretamente nos campi das escolas participantes, oferecendo segurança e praticidade para as crianças e famílias.',
+          q: 'Onde funcionam os programas de After-School?',
+          a: 'Nossos programas de After-School Care funcionam diretamente nos campi das escolas participantes, oferecendo segurança e praticidade para as crianças e famílias.',
         },
         {
           q: 'O que as famílias podem esperar no dia a dia?',

@@ -56,7 +56,7 @@ export function ProgramSections({ lang, onNavigate }: ProgramSectionsProps) {
               <div className="relative overflow-hidden rounded-[2.5rem] bg-white p-2.5 shadow-xl shadow-[#101B42]/10">
                 <img
                   src="/images/afterschool.jpg"
-                  alt="Supervised Before and After School Care on school campus"
+                  alt="Supervised After-School Care on school campus"
                   className="aspect-[4/3.2] w-full rounded-[2rem] object-cover transition-transform duration-500 hover:scale-[1.02]"
                 />
               </div>
@@ -91,7 +91,7 @@ export function ProgramSections({ lang, onNavigate }: ProgramSectionsProps) {
               <div className="mt-9 flex flex-wrap items-center gap-3.5">
                 <button
                   type="button"
-                  onClick={() => onNavigate('/before-after-school')}
+                  onClick={() => onNavigate('/after-school')}
                   className="btn-tactile font-heading group inline-flex h-15 items-center gap-2.5 rounded-full bg-[#101B42] px-8 text-sm font-extrabold uppercase tracking-wider text-white hover:bg-[#3355D6]"
                 >
                   {afterschool.cta}
@@ -222,8 +222,10 @@ export function ProgramSections({ lang, onNavigate }: ProgramSectionsProps) {
                     {commitment.body}
                   </p>
 
-                  <blockquote className="mt-7 rounded-2xl bg-[#FFD026] p-6 font-display text-2xl leading-[1.18] text-[#101B42]">
-                    “{commitment.closing}”
+                  <blockquote className="mt-7 rounded-2xl bg-[#FFD026] px-7 py-6 text-center shadow-sm shadow-[#101B42]/6 sm:px-9 sm:py-7">
+                    <p className="font-display text-balance text-xl leading-[1.28] text-[#101B42] sm:text-2xl">
+                      “{commitment.closing}”
+                    </p>
                   </blockquote>
 
                   <button

@@ -17,7 +17,7 @@ import { type AppRoute, type Lang, type ProgramKey } from './data/content'
 
 const VALID_ROUTES: AppRoute[] = [
   '/',
-  '/before-after-school',
+  '/after-school',
   '/summer-camp',
   '/our-commitment',
   '/parent-portal',
@@ -25,6 +25,7 @@ const VALID_ROUTES: AppRoute[] = [
 
 function resolveRouteFromLocation(): AppRoute {
   const path = window.location.pathname.replace(/\/+$/, '') || '/'
+  if (path === '/before-after-school') return '/after-school'
   const match = VALID_ROUTES.find((r) => r === path)
   return match || '/'
 }
@@ -99,7 +100,7 @@ export function App() {
           </div>
         )}
 
-        {currentRoute === '/before-after-school' && (
+        {currentRoute === '/after-school' && (
           <BeforeAfterSchoolPage
             lang={lang}
             onNavigate={navigate}

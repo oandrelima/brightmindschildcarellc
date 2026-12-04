@@ -37,7 +37,7 @@ export function TrustAndResources({
 
   const handleResourceClick = (idx: number) => {
     if (idx === 0) {
-      onNavigate('/before-after-school')
+      onNavigate('/after-school')
     } else if (idx === 1) {
       onNavigate('/our-commitment')
     } else if (idx === 2) {
@@ -120,9 +120,9 @@ export function TrustAndResources({
         </svg>
 
         <div className="relative z-10 mx-auto max-w-[1360px] px-4 py-24 sm:px-8 sm:py-32">
-          <div className="grid items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
-            {/* Left Column: Title + Direct Family Contact Card so both sides feel complete */}
-            <Reveal className="flex flex-col justify-between lg:col-span-5">
+          <div className="grid items-start gap-10 lg:min-h-[540px] lg:grid-cols-12 lg:gap-12">
+            {/* Left Column: Fixed-size Title + Direct Family Support Card (never stretches on FAQ toggle) */}
+            <Reveal className="flex flex-col lg:col-span-5">
               <div>
                 <h2 className="font-display text-5xl leading-[1.06] text-[#101B42] sm:text-6xl">
                   {t.faq.headline}
@@ -163,7 +163,7 @@ export function TrustAndResources({
 
             {/* Right Column: Substantial Disclosure Stack */}
             <Reveal delayMs={90} className="lg:col-span-7">
-              <div className="card-grain flex h-full flex-col justify-center rounded-[2.25rem] bg-white px-7 py-5 shadow-xl shadow-[#101B42]/10 sm:px-10 sm:py-7">
+              <div className="card-grain rounded-[2.25rem] bg-white px-7 py-5 shadow-xl shadow-[#101B42]/10 sm:px-10 sm:py-7">
                 {t.faq.items.map((item, idx) => {
                   const isOpen = openFaq === idx
                   return (

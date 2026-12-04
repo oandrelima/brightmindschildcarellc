@@ -20,7 +20,7 @@ export function HeroAndFinder({ lang, onOpenTour, onNavigate }: HeroAndFinderPro
 
   const [finderOpen, setFinderOpen] = useState(false)
   const [selectedProgram, setSelectedProgram] = useState<ProgramKey>('afterschool')
-  const [selectedSchedule, setSelectedSchedule] = useState<string>('before_after')
+  const [selectedSchedule, setSelectedSchedule] = useState<string>('five')
 
   const scheduleOptions = t.finder.schedules[selectedProgram]
   const activeSchedule = scheduleOptions.some((s) => s.value === selectedSchedule)
@@ -256,7 +256,7 @@ export function HeroAndFinder({ lang, onOpenTour, onNavigate }: HeroAndFinderPro
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
             <button
               type="button"
-              onClick={() => onNavigate('/before-after-school')}
+              onClick={() => onNavigate('/after-school')}
               className="btn-tactile font-heading rounded-full bg-white px-6 py-3 text-xs font-extrabold uppercase tracking-wider text-[#101B42] shadow-xs hover:bg-[#101B42] hover:text-white"
             >
               {t.nav.afterschool}
