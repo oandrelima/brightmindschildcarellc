@@ -62,7 +62,7 @@ export function Header({
             e.preventDefault()
             go('/')
           }}
-          className={`flex h-14 items-center rounded-full bg-white/95 px-4 backdrop-blur-md transition-shadow duration-200 ${
+          className={`flex h-14 cursor-pointer items-center rounded-full bg-white/95 pl-2 pr-5 backdrop-blur-md transition-shadow duration-200 ${
             scrolled
               ? 'shadow-lg shadow-[#101B42]/10 ring-1 ring-[#101B42]/8'
               : 'shadow-sm shadow-[#101B42]/6'

@@ -32,8 +32,8 @@ export function ParentPortal({ onBackHome, onOpenTour }: ParentPortalProps) {
         <div className="card-grain rounded-[2.25rem] bg-white p-8 text-center shadow-2xl shadow-[#101B42]/16 sm:p-10">
           <img
             src="/images/bright-minds-logo.png"
-            alt="Bright Minds Childcare"
-            className="mx-auto h-12 w-auto object-contain"
+            alt="Bright Minds Childcare LLC"
+            className="mx-auto h-28 w-28 rounded-full object-contain drop-shadow-md sm:h-32 sm:w-32"
           />
 
           <h1 className="mt-6 font-display text-4xl leading-none text-[#101B42]">
